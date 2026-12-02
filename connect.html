@@ -18,16 +18,17 @@
   </nav>
   <main>
     <h1>Connect or reconnect</h1>
-<p>Felix Ledger runs on the owner's private computer in Malaysia and Singapore and is operated through a terminal. A QuickBooks Online company admin for Hong H &amp; S Furniture Construction Pte. Ltd. must authorize the single <code>com.intuit.quickbooks.accounting</code> scope. Within that scope the tool can read and write accounting records. A write to the live company is made only after Felix Sean Chan approves that specific change. There is no automatic, bulk or unattended posting.</p>
+<p>Felix Ledger runs on the owner's private computer in Malaysia and Singapore and is operated through a terminal. Connect a QuickBooks Online company only after AFA has written authority from that client and Felix Sean Chan has approved the connection. A company administrator of the intended company must authorize the single <code>com.intuit.quickbooks.accounting</code> scope. Within that scope the tool can read and write accounting records. A write to a live company is made only after Felix Sean Chan approves that specific change. There is no automatic, bulk or unattended posting.</p>
 <ol>
-<li>The operator starts the connection in the local tool, which prints an authorization URL.</li>
-<li>The company admin opens that URL in a browser, signs in to Intuit as a company admin, selects <strong>only</strong> Hong H &amp; S Furniture Construction Pte. Ltd., and approves access.</li>
+<li>The operator starts the connection in the local tool, which prints an authorization URL, and chooses an alias for the company (for example <code>hong</code> or <code>sky2</code>).</li>
+<li>The company admin opens that URL in a browser, signs in to Intuit as a company admin, selects <strong>only the intended client company</strong>, and approves access.</li>
 <li>Intuit redirects to the <a href="callback/">callback page</a> on this site. Copy the full URL shown there.</li>
 <li>In a private terminal session on the same computer where the connection was started, paste the copied URL directly into the local tool's hidden prompt and press Enter. Never pass the callback URL on a command line or in chat. Finish promptly: the authorization code is single-use and valid for only a few minutes.</li>
+<li>The tool shows the company name returned by QuickBooks. The operator must confirm that exact name before the company is added to the allow-list. If the name is declined, the new authorization is revoked and is not kept.</li>
 <li>Clear the clipboard after finishing.</li>
 </ol>
-<p>GitHub Pages receives the authorization code, company ID and state in its request logs, and AFA cannot control or suppress those logs. The authorization code is single-use and short-lived. Exchanging it also requires the app's client secret, which is never on this site. The callback page makes no onward request and stores nothing.</p>
-<p>To reconnect after expiry or revocation, repeat these steps with a fresh authorization URL.</p>
+<p>Every later command names the company with <code>--company</code> and that alias or realm ID. There is no implicit default across companies. GitHub Pages receives the authorization code, company ID and state in its request logs, and AFA cannot control or suppress those logs. The authorization code is single-use and short-lived. Exchanging it also requires the app's client secret, which is never on this site. The callback page makes no onward request and stores nothing.</p>
+<p>To reconnect after expiry or revocation, or to connect a further authorised client company, repeat these steps with a fresh authorization URL.</p>
   </main>
   <footer>
     <p>AFA Business Solutions Pte. Ltd. · UEN 201829851G · ACRA-registered in Singapore</p>

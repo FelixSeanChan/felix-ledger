@@ -18,10 +18,10 @@
   </nav>
   <main>
     <h1>Disconnect</h1>
-<p>The owner disconnects manually from the local tool on the private computer. Nothing is revoked automatically. A disconnect first shows a dry run of what it would do. A confirmed disconnect sends the current refresh token to Intuit's revoke endpoint over HTTPS and, only after Intuit confirms success, removes the local token files and their backup copies.</p>
-<p>If the company admin has already disconnected Felix Ledger inside QuickBooks Online, the owner removes the local token copies without sending a revoke request.</p>
-<p>Disconnecting leaves QuickBooks records, local exports, write previews and the owner's record of approved changes in place, and does not stop other tools on the computer. Retained files are handled as set out in the <a href="privacy.html">privacy policy</a>.</p>
-<p>To reconnect, follow the <a href="connect.html">connection steps</a> with fresh company admin consent.</p>
+<p>The owner disconnects one company at a time from the local tool on the private computer, naming that company with <code>--company</code>. Nothing is revoked automatically. A disconnect first shows a dry run of what it would do. A confirmed disconnect sends that company's current refresh token to Intuit's revoke endpoint over HTTPS and, only after Intuit confirms success, removes the local token file for that company, any leftover staging or backup token files for it, and marks it disconnected on the allow-list. Other connected companies are not touched.</p>
+<p>If the company admin has already disconnected Felix Ledger inside QuickBooks Online, the owner can remove the local token copies for that company without sending a revoke request, using a confirmed local-only disconnect.</p>
+<p>Disconnecting leaves QuickBooks records, local exports, write previews and the owner's audit record of approved changes in place, and does not stop other tools on the computer. Retained files are handled as set out in the <a href="privacy.html">privacy policy</a>.</p>
+<p>To reconnect the same company, or to connect another authorised client company, follow the <a href="connect.html">connection steps</a> with fresh company admin consent.</p>
   </main>
   <footer>
     <p>AFA Business Solutions Pte. Ltd. · UEN 201829851G · ACRA-registered in Singapore</p>
